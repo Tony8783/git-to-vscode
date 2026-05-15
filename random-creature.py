@@ -23,3 +23,4 @@ if __name__ == "__main__":
     main()
 
 print("This is a random creature generator for Git to VSCode integration.")
+print ("Feel free to run this file to see what kind of creature you can create!")
