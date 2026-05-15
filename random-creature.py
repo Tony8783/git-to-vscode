@@ -22,3 +22,6 @@ def main():
 if __name__ == "__main__":
     main()
 
+print("This is a random creature generator for Git to VSCode integration.")
+print ("Feel free to run this file to see what kind of creature you can create!")
+print ("You can also edit the lists of colors, animals, and powers to create even more unique creatures!")
