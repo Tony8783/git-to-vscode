@@ -1,5 +1,6 @@
 import random
 
+print("HOWDYA DOIN?")
 
 def create_creature():
     colors = ["blue", "green", "purple", "orange", "silver"]
@@ -20,3 +21,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

@@ -29,3 +29,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+print("This is a nonsense file for Git to VSCode integration.")
