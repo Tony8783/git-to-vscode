@@ -22,3 +22,4 @@ def main():
 if __name__ == "__main__":
     main()
 
+print("This is a random creature generator for Git to VSCode integration.")
