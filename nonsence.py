@@ -1,10 +1,14 @@
 import random
+# testing wink
+# yahoo
+# ok i gotta
 
 
 def make_silly_sentence():
     animals = ["penguin", "llama", "frog", "raccoon", "hamster"]
     actions = ["danced with", "argued with", "invented", "chased", "ignored"]
-    objects = ["a toaster", "a cloud", "three socks", "a tiny robot", "a sandwich"]
+    objects = ["a toaster", "a cloud",
+               "three socks", "a tiny robot", "a sandwich"]
 
     animal = random.choice(animals)
     action = random.choice(actions)
